@@ -1,0 +1,56 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.heading {
+    height: 50px;
+    width: 100%;
+    background-color: aquamarine;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px;
+    background-color: aquamarine;
+    width: 100vw;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 10%;
+}
+
+.choice img {
+    height: 130px;
+    width: 150px;
+    border-radius: 50%;
+}
+
+.wins {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: 1.7rem;
+    font-weight: 400;
+    margin: 10%;
+}
+
+.winner {
+    display: flex;
+    justify-content: center;
+    /* background-color: blanchedalmond; */
+
+    /* width: ; */
+    height: 40px;
+    padding: 10px;
+}
+
+#winner {
+    background-color: gold;
+    padding: 10px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+}
