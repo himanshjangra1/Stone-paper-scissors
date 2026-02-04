@@ -24,9 +24,10 @@ h1 {
 }
 
 .choice img {
-    height: 130px;
+    height: 140px;
     width: 150px;
     border-radius: 50%;
+    border: 2px solid pink;
 }
 
 .wins {
